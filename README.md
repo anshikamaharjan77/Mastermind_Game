@@ -1,2 +1,3 @@
 # Mastermind_Game
 A simple yet attractive 4-digit number guessing game built with Python and Tkinter, where players try to crack a randomly generated code by entering 4-digit guesses and receiving instant feedback on how many digits are correct and in the right position. Simply run the Python script, type your guesses, and use the visual feedback to logically deduce the secret number until you become a Mastermind!
+Enjoy..
